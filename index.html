@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelCrafter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>PixelCrafter</h1>
+
+    <div class="toolbar">
+        <button onclick="selectBlock('grass')">🌱 Grass</button>
+        <button onclick="selectBlock('dirt')">🟫 Dirt</button>
+        <button onclick="selectBlock('stone')">🪨 Stone</button>
+        <button onclick="selectBlock('wood')">🪵 Wood</button>
+    </div>
+
+    <p>Left Click: Place | Right Click: Break | WASD: Move</p>
+
+    <div id="game"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
